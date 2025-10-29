@@ -1,0 +1,14 @@
+#underline-removed {
+  text-decoration: none;
+}
+
+.tree-img {
+  width: 100px;
+  height: 50px;
+}
+
+.big-box {
+  width: 100%;
+  height: 1000px;
+  border: 5px solid red;
+}
